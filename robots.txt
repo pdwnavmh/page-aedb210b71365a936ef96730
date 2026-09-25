@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.srw5tl.cn/sitemap.xml
